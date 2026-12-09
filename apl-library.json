@@ -1,20 +1,20 @@
 {
-  "name": "pysignalr",
-  "package": "pysignalr",
-  "version": "1.0.0",
-  "title": "مكتبة pysignalr — مكتبة pysignalr للغة APL للغة APL",
-  "description": "مكتبة pysignalr للغة APL. كلمات عربية للغة APL تلف حزمة pysignalr.",
-  "entry": "pysignalr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pysignalr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pysignalr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pysignalr"
+ "name": "pysignalr",
+ "package": "pysignalr",
+ "version": "1.0.0",
+ "title": "مكتبة pysignalr للغة APL",
+ "description": "مكتبة pysignalr للغة APL. كلمات عربية للغة APL تلف حزمة pysignalr.",
+ "entry": "pysignalr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pysignalr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pysignalr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pysignalr"
 }
