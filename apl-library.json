@@ -3,7 +3,7 @@
  "package": "pysignalr",
  "version": "1.0.0",
  "title": "مكتبة pysignalr للغة APL",
- "description": "مكتبة pysignalr للغة APL. كلمات عربية للغة APL تلف حزمة pysignalr.",
+ "description": "الاتصال بخدمات SignalR بأسماء عربية: البروتوكولات والرسائل.",
  "entry": "pysignalr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
